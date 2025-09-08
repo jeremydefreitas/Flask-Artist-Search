@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Artist Search</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body class="body">
+    <header class="header"><a href="/">Artist Search</a></header>
+    <main>
+      <section class="search">
+        <form class="search-bar">
+          <input
+            name="search"
+            placeholder="Please enter an artist name."
+            required
+          />
+          <button type="submit">
+            <img src="/static/search_icon.png" width="20px" alt="Search" />
+          </button>
+          <button class="clear" type="reset">
+            <img
+              src="/static/clear_icon.png"
+              width="14px"
+              alt="Clear"
+              onclick="document.querySelector('.results').innerHTML = ''; document.querySelector('.artist-details').innerHTML = '';"
+            />
+          </button>
+        </form>
+      </section>
+
+      <div class="loading"></div>
+      <div class="results"></div>
+      <div class="details-loading"></div>
+      <div class="artist-details"></div>
+
+      <script src="/static/scripts.js"></script>
+    </main>
+
+    <footer class="footer">
+      Powered by
+      <img src="/static/artsy_logo.svg" width="15px" />
+      <a href="https://www.artsy.net/">Artsy.</a>
+    </footer>
+  </body>
+</html>
